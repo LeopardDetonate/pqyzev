@@ -1,0 +1,29 @@
+Equity Lens
+
+Copyright (C) 2026 Seungbeom Hong (홍승범)
+
+Equity Lens is a personal equity research workspace originally
+designed and developed by Seungbeom Hong.
+
+Original source repository:
+https://github.com/top050111-ship-it/equity-lens-local
+
+This project is licensed under the GNU Affero General Public
+License version 3 or later.
+
+See the LICENSE file for the full license terms.
+
+Release: v2.0
+
+This release adds a fourth research role for technical analysis,
+records price history sources and availability, and improves
+source review in the first report and selective recovery in
+saved reports. The public demo uses synthetic data.
+
+Research outputs are automatically generated drafts. Completion
+indicates execution status, not factual accuracy, investment
+suitability, or complete coverage of all research topics.
+
+Third-party components, models, and data remain subject to their
+respective licenses and terms. See SECURITY.md for data handling
+and private vulnerability reporting.

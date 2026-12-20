@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+pydantic>=2.8,<3
+fastapi>=0.115.8,<1
+uvicorn>=0.30,<1
+certifi>=2024.2.2
+defusedxml>=0.7.1,<1
+tzdata>=2024.1
+SQLAlchemy>=2.0.36,<2.1
+psycopg[binary]>=3.2,<4
+PyJWT>=2.10,<3
+tiktoken>=0.8,<1
+cryptography>=42,<46

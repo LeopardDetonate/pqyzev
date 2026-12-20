@@ -1,0 +1,2 @@
+See ../docs/VALIDATION.md for the current verification record and the
+scope of earlier Qwen3:4b runs.
