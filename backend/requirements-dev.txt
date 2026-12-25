@@ -1,3 +1,3 @@
 httpx>=0.27,<1
 httpx2>=2,<3
-starlette>=0.44,<2
+starlette>=1.11.2,<2
